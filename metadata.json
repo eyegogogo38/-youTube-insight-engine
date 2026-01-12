@@ -1,0 +1,5 @@
+{
+  "name": "YouTube Content Discovery Engine",
+  "description": "An advanced tool for creators to identify viral video patterns, analyze audience sentiment via Gemini AI, and generate high-potential content ideas based on view-to-subscriber ratios.",
+  "requestFramePermissions": []
+}
